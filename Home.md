@@ -19,3 +19,4 @@ Bienvenue, vous trouverez ici les ressources des ateliers "Initiation à la cré
 ## Session #3 (29/01/2019)
 
 * Blender : Prise en main
+* Création d'un véhicule, sous blender
