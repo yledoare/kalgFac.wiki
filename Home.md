@@ -2,6 +2,7 @@
 
 Bienvenue, vous trouverez ici les ressources des ateliers "Initiation à la création de jeux vidéos", organisés au FabLab de Concarneau
 
+[Liens utiles](https://github.com/yledoare/kalgFac/wiki/Liens)
 Session #1 :
 * Présentations
 * Godot : Installation, lancement d'un "Doom like', modification d'une image (BOOM au coup de feu) et tests
