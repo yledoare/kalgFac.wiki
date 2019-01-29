@@ -18,5 +18,5 @@ Bienvenue, vous trouverez ici les ressources des ateliers "Initiation à la cré
 
 ## Session #3 (29/01/2019)
 
-* Blender : Prise en main
+* Blender, prise en main : https://www.youtube.com/watch?v=PaFt455eS98
 * Création d'un véhicule, sous blender
